@@ -1,5 +1,14 @@
 # @medusajs/utils
 
+## 2.24.0
+
+### Patch Changes
+
+- [#18151](https://github.com/medusajs/medusa/pull/18151) [`86a8608`](https://github.com/medusajs/medusa/commit/86a86085341d79cdc6c99d1c13c5a46f313dd8ca) Thanks [@NicolasGorga](https://github.com/NicolasGorga)! - fix(payment-stripe,core-flows): don't delete a payment session whose PaymentIntent succeeded but wasn't refunded, so replacing a session while the succeeded webhook is in flight no longer loses the payment
+
+- Updated dependencies []:
+  - @medusajs/deps@2.24.0
+
 ## 2.23.2
 
 ### Patch Changes
