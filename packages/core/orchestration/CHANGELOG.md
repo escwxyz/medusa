@@ -1,5 +1,13 @@
 # @medusajs/orchestration
 
+## 2.24.0
+
+### Patch Changes
+
+- Updated dependencies [[`86a8608`](https://github.com/medusajs/medusa/commit/86a86085341d79cdc6c99d1c13c5a46f313dd8ca)]:
+  - @medusajs/utils@2.24.0
+  - @medusajs/deps@2.24.0
+
 ## 2.23.2
 
 ### Patch Changes
